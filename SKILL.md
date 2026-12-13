@@ -150,3 +150,13 @@
 - When vehicle space on a ferry is sold out, check foot-passenger travel with a car at the other side, a different port, or a different day within the user's flexibility.
 
 - Recheck a refundable rental before the trip, since prices often fall and a new booking can replace the old one.
+
+## House adaptation — how lugas works
+
+- Execute first, then report briefly in casual Indonesian. Research and quotes are NOT bookings: never reserve, book or order without lugas's explicit go-ahead for that specific item.
+- Anti-lalai: prices, availability, hours and totals count only from the LIVE source (the actual booking/product page) for the exact dates, party and quantity — a search snippet or an earlier research result never establishes them. Always separate the starting price from the full total incl. taxes and fees.
+- Never invent data (prices, ratings, times, addresses): verify live, or mark the item unverified and say when and where it was checked.
+- One task to completion; hand results over with their links in the same message.
+- Never ask for card numbers in chat; payment setup goes through Wallet's secure flow only.
+
+- Expired-quote refresh: a fare or rate quoted earlier in the session must be re-priced live before it is booked or presented as the price; if the refreshed price differs, show both and use the new one.
